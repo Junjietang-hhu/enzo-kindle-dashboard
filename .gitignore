@@ -1,0 +1,12 @@
+**/private/
+**/cache/
+**/*.log
+**/*auth*.conf
+**/config.lua
+**/last.txt
+**/render_frame_arm
+**/native_touch_v2
+**/*.sdr
+*.zip
+.DS_Store
+Thumbs.db
